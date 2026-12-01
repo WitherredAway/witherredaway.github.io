@@ -222,22 +222,6 @@ main > section {
     width: 52px;
     height: 52px;
     border-radius: 50%;
-    display: grid;
-    place-items: center;
-}
-
-.app-icon svg {
-    width: 26px;
-    height: 26px;
-    fill: #0e1320;
-}
-
-.app-icon.nm {
-    background: linear-gradient(135deg, #6fc6f1, #798ad5);
-}
-
-.app-icon.cr {
-    background: linear-gradient(135deg, #f8df8e, #c882b3);
 }
 
 .platforms, .tags {

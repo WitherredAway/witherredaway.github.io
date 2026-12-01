@@ -12,8 +12,8 @@ prefixTo.addEventListener("change", () => ($("output").placeholder = PLACEHOLDER
 
 $("btn-form").addEventListener("click", () => {
     const from = prefixFrom.value;
-    // A trailing space in the old prefix is optional, so "p! start" and "p!start" both match.
-    const pattern = new RegExp(`([^\\p{L}\\p{N}_]|^)${escapeRegex(from)}${from.endsWith(" ") ? "?" : ""}`, "gu");
+    // Swallow one space after the old prefix, so "p! start" and "p!start" both become "/start".
+    const pattern = new RegExp(`([^\\p{L}\\p{N}_]|^)${escapeRegex(from.trimEnd())} ?`, "gu");
     $("output").value = $("input").value.replace(pattern, (_, before) => before + prefixTo.value);
     syncCopyButtons();
 });

@@ -1,81 +1,179 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-        <meta charset="UTF-8">
-        <meta name="description" content="Witherr's personal website with features such as various tools for the discord bot Poketwo">
-        <link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Witherr · Android &amp; Wear OS developer</title>
+    <meta name="description" content="Witherr is a software developer building Android and Wear OS apps, including Notification Mirror and Camera Remote, and a core developer of Pokétwo.">
+    <meta name="author" content="Witherr">
+    <meta name="theme-color" content="#0e1320">
+    <link rel="canonical" href="https://witherredaway.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://witherredaway.github.io/">
+    <meta property="og:title" content="Witherr · Android &amp; Wear OS developer">
+    <meta property="og:description" content="Software developer building Android and Wear OS apps: Notification Mirror and Camera Remote.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/style.css">
+    <script defer src="/assets/stats.js"></script>
+</head>
+<body>
+    <header class="nav">
+        <div class="wrap nav-inner">
+            <a href="/" class="brand">witherr</a>
+            <nav>
+                <a href="#apps">Apps</a>
+                <a href="#work">Work</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
 
-        <title>Hey, I'm Witherr!</title>
-    </head>
+    <main>
+        <section class="hero wrap">
+            <p class="eyebrow">Software developer</p>
+            <h1>Hey, I'm <span class="accent">Witherr</span>.</h1>
+            <p class="lead">
+                I build Android and Wear OS apps that make your watch do more of the work your phone usually does.
+                I'm also a core developer of <a href="https://github.com/poketwo/poketwo">Pokétwo</a>, a Pokémon game on Discord played in 2.3M+ servers.
+            </p>
+            <div class="actions">
+                <a class="btn primary" href="#apps">See my apps</a>
+                <a class="btn" href="https://github.com/WitherredAway">GitHub</a>
+                <a class="btn" href="mailto:witherredaway@gmail.com">Email me</a>
+            </div>
+        </section>
 
-    <body>
-        <div class="container">
-            <div class="section">
-                <h1><small id="main-header-small">Hey there, I'm </small><big id="main-header-big">Witherr</big><big>!</big></h1>
-                <div class="subsection">
-                    Nice to meet you :)
-                    <br/><br/>Welcome to my very simple personal website where you can find info about me and various projects of mine.
-                    <br/><br/><i>I'm still at an early stage of learning web development, so there are many more improvements to come!</i>
-                </div>
-            </div>
-            <br/>
-            <div class="section">
-                <h1 class="section-header" style="color: #c75493">About me</h1>
-                <div class="subsection">
-                    You can call me Witherr. "Witherr" is my online alias and I love programming.
-                    I have a discord bot with features that I'm quite proud of which I'm excited to make public at some point.
-                    <br/><br/>I mainly work with <span style="color: #798ad5">discord bots</span>, <span style="color: #81ceae">API requests</span>,
-                    <span style="color: #c882b3">Data Science</span> libraries like <span style="color: #f8df8e">pandas</span> and <span style="color: #85b4cc">numpy</span> and much more.
-                    But I'm constantly looking for new things to learn and create.
-                </div>
-            </div>
-            <br/>
-            <div class="section">
-                <h1 class="section-header" style="color: #6fc6f1">My projects</h1>
-                <a href="https://github.com/WitherredAway/Yeet" target="_blank" class="project">
-                    <div class="subsection">
-                        <div class="icon-text">
-                            <text style="color: #798ad5;"><u>My discord bot</u></text>
+        <section id="apps" class="wrap">
+            <h2>Apps</h2>
+            <p class="section-lead">Open-source apps for Android phones and Wear OS watches, written in Kotlin.</p>
+
+            <div class="apps">
+                <article class="app" data-repo="WitherredAway/NotificationMirror">
+                    <div class="app-head">
+                        <div class="app-icon nm" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg>
                         </div>
-                        <div class="icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2 24 24" width="30" fill="#798ad5">
-                                <path d="M15.45,0 C16.5684694,0 17.4812026,0.901320283 17.4997134,2.02517151 L17.5,2.06 L17.5,20 L15.35,18.1 L14.14,16.98 L12.86,15.79 L13.39,17.64 L2.05,17.64 C0.931530612,17.64 0.0187973761,16.7386797 0.000286625896,15.6148285 L0,15.58 L0,2.06 C0,0.931632653 0.901320283,0.0187984173 2.01547452,0.00028663652 L2.05,0 L15.45,0 Z M7.32,4.78 L7.22,4.6599169 L7.1630624,4.66059412 C6.890192,4.66871965 5.6772,4.7596 4.41,5.71 L4.36156128,5.802081 C4.110624,6.291581 2.97,8.6742 2.97,11.54 L2.99079837,11.5731719 C3.132297,11.789822 4.0089,12.9963 6.02,13.06 L6.31452473,12.6987136 C6.43107266,12.5548097 6.56647059,12.3864706 6.69,12.23 C5.5242617,11.8811964 5.02413637,11.1785226 4.94987673,11.0655003 L4.94,11.05 L4.98113281,11.0774219 C5.02625,11.1067188 5.1075,11.1575 5.22,11.22 C5.23,11.23 5.24,11.24 5.26,11.25 C5.29,11.27 5.32,11.28 5.35,11.3 C5.6,11.44 5.85,11.55 6.08,11.64 C6.49,11.8 6.98,11.96 7.55,12.07 C8.27857143,12.206 9.12982041,12.2570694 10.0579114,12.0948686 L10.14,12.08 C10.61,12 11.09,11.86 11.59,11.65 C11.94,11.52 12.33,11.33 12.74,11.06 L12.7236045,11.0849198 C12.6278835,11.2248395 12.1044828,11.9182759 10.93,12.25 L11.0953826,12.4572606 C11.347936,12.770868 11.59,13.06 11.59,13.06 C13.8,12.99 14.65,11.54 14.65,11.54 C14.65,8.32 13.21,5.71 13.21,5.71 C11.9716,4.7812 10.784972,4.67329454 10.4769888,4.66128549 L10.4,4.6599169 L10.26,4.82 C11.7675403,5.28112997 12.5594623,5.92313048 12.7194499,6.06258405 L12.75,6.09 C11.71,5.52 10.69,5.24 9.74,5.13 C9.02,5.05 8.33,5.07 7.72,5.15 C7.66,5.15 7.61,5.16 7.55,5.17 L7.493785,5.17528 C7.11445,5.21385 6.2965,5.3535 5.28,5.8 L5.13470143,5.86775227 C4.9530442,5.9537305 4.82068394,6.02127593 4.74962341,6.05838585 L4.69,6.09 C4.69,6.09 5.503483,5.315721 7.26629086,4.79567994 L7.32,4.78 Z M6.94,8.39 C7.51,8.39 7.97,8.89 7.96,9.5 C7.96,10.11 7.51,10.61 6.94,10.61 C6.38,10.61 5.92,10.11 5.92,9.5 C5.92,8.89 6.37,8.39 6.94,8.39 Z M10.59,8.39 C11.16,8.39 11.61,8.89 11.61,9.5 C11.61,10.11 11.16,10.61 10.59,10.61 C10.03,10.61 9.57,10.11 9.57,9.5 C9.57,8.89 10.02,8.39 10.59,8.39 Z">
-                                </path>
-                            </svg>
+                        <div>
+                            <h3>Notification Mirror</h3>
+                            <p class="platforms"><span>Phone</span><span>Wear OS</span></p>
                         </div>
                     </div>
-                </a><br/>
-                <div class="subsection">
-                    <span style="color: #fbdf84"><u>Poketwo Tools</u></span>
-                    <br/>Note: These tools use an experimental program which is why they may take some time to load!
-                    <a href="/tools/ids/" target="_blank">
-                        <li>Extract pokemon IDs from embeds</li>
-                    </a>
-                    <a href="/tools/pokemon-names/" target="_blank">
-                        <li>Extract pokemon names from embeds</li>
-                    </a>
-                    <a href="/tools/prefix-replacer/" target="_blank">
-                        <li>Replace prefix in tags</li>
-                    </a>
-                </div>
-                <br/>
-                <a href="https://github.com/WitherredAway" target="_blank" class="project">
-                    <div class="subsection">
-                        <div class="icon-text">
-                            <text style="color: #ffffff;"><u>You can find the rest of my projects on my github</u></text><br/>
+                    <p>Mirrors your phone's notifications to your Wear OS watch, with full control over what reaches your wrist and how.</p>
+                    <ul class="features">
+                        <li>Reply and press any notification button from the watch</li>
+                        <li>Conversations stack up instead of replacing each other</li>
+                        <li>Per-app settings, app whitelist and regex keyword filters</li>
+                        <li>Do Not Disturb sync, screen-off modes and custom vibration patterns</li>
+                        <li>Notifications are encrypted between phone and watch</li>
+                    </ul>
+                    <dl class="stats">
+                        <div><dt>Stars</dt><dd data-stat="stars">24</dd></div>
+                        <div><dt>Downloads</dt><dd data-stat="downloads">708</dd></div>
+                        <div><dt>Latest</dt><dd data-stat="version">v1.7.0</dd></div>
+                    </dl>
+                    <div class="app-links">
+                        <!-- Google Play badge goes here once published -->
+                        <a class="btn primary" href="https://github.com/WitherredAway/NotificationMirror/releases/latest">Download</a>
+                        <a class="btn" href="https://github.com/WitherredAway/NotificationMirror">Source</a>
+                    </div>
+                </article>
+
+                <article class="app" data-repo="WitherredAway/CameraRemote">
+                    <div class="app-head">
+                        <div class="app-icon cr" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M9 3 7.17 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.17L15 3H9Zm3 15a5 5 0 1 1 0-10 5 5 0 0 1 0 10Zm0-2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg>
                         </div>
-                        <div class="icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 24 24" width="30" fill="#fff">
-                                <path d="M8.18 15.008c.12 0 .211-.004.271-.012a.317.317 0 0 0 .18-.107c.06-.063.09-.154.09-.274l-.004-.557c-.003-.355-.004-.637-.004-.844l-.188.033a2.41 2.41 0 0 1-.455.028 3.498 3.498 0 0 1-.57-.057 1.276 1.276 0 0 1-.548-.246 1.04 1.04 0 0 1-.36-.503l-.082-.189a2.046 2.046 0 0 0-.258-.417.989.989 0 0 0-.357-.312l-.057-.04a.602.602 0 0 1-.106-.1.455.455 0 0 1-.074-.114c-.016-.038-.003-.07.04-.094a.533.533 0 0 1 .238-.037l.164.025c.11.021.245.087.406.196.16.11.293.251.397.426.126.224.277.395.455.512a.964.964 0 0 0 .536.176c.18 0 .336-.013.467-.04a1.63 1.63 0 0 0 .369-.124c.049-.365.182-.647.4-.843a5.61 5.61 0 0 1-.839-.148 3.346 3.346 0 0 1-.77-.32 2.204 2.204 0 0 1-.66-.548c-.174-.219-.317-.505-.43-.86a4.09 4.09 0 0 1-.167-1.229c0-.66.216-1.223.647-1.687-.202-.497-.183-1.054.057-1.671.159-.05.394-.013.705.11.311.123.54.228.684.316.145.087.26.16.348.22a5.814 5.814 0 0 1 1.573-.212c.54 0 1.065.07 1.573.213l.31-.197c.214-.13.465-.251.754-.36.29-.11.511-.14.664-.09.246.617.268 1.174.065 1.67.432.465.648 1.027.648 1.688 0 .464-.056.875-.168 1.233-.112.358-.257.644-.434.86a2.29 2.29 0 0 1-.664.545 3.342 3.342 0 0 1-.77.32 5.605 5.605 0 0 1-.84.147c.284.245.426.633.426 1.163v1.957c0 .093.014.168.041.226a.226.226 0 0 0 .131.119c.06.021.114.035.16.04.047.006.113.009.2.009h-1.966-2.227z">
-                                </path>
-                                <path d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16zm0 2C4.477 20 0 15.523 0 10S4.477 0 10 0s10 4.477 10 10-4.477 10-10 10z">
-                                </path>
-                            </svg>
+                        <div>
+                            <h3>Camera Remote</h3>
+                            <p class="platforms"><span>Phone</span><span>Wear OS</span></p>
                         </div>
-                    </div></a>
+                    </div>
+                    <p>Turns your watch into a remote for the camera app you already use, so you keep its quality and features.</p>
+                    <ul class="features">
+                        <li>Works with any camera app: it finds buttons by their labels</li>
+                        <li>Double pinch your watch hand to take the shot</li>
+                        <li>Photos, video, timer, burst, flash, flip and bezel zoom</li>
+                        <li>Preview each photo on the watch, then save or delete it</li>
+                        <li>Wear OS tile for quick shots from the watch face</li>
+                    </ul>
+                    <dl class="stats">
+                        <div><dt>Stars</dt><dd data-stat="stars">11</dd></div>
+                        <div><dt>Downloads</dt><dd data-stat="downloads">729</dd></div>
+                        <div><dt>Latest</dt><dd data-stat="version">v2.0.0</dd></div>
+                    </dl>
+                    <div class="app-links">
+                        <!-- Google Play badge goes here once published -->
+                        <a class="btn primary" href="https://github.com/WitherredAway/CameraRemote/releases/latest">Download</a>
+                        <a class="btn" href="https://github.com/WitherredAway/CameraRemote">Source</a>
+                    </div>
+                </article>
             </div>
-            
-        </div>
-    </body>
+        </section>
+
+        <section id="work" class="wrap">
+            <h2>Work</h2>
+            <article class="card work">
+                <div class="work-head">
+                    <h3><a href="https://github.com/poketwo/poketwo">Pokétwo</a></h3>
+                    <p class="muted">Software developer</p>
+                </div>
+                <p>A Pokémon catching and battling game on Discord, played in 2.3M+ servers by 7.7M+ trainers.</p>
+                <ul class="features">
+                    <li>Design and ship gameplay features end to end: commands, interactions and the artwork behind them</li>
+                    <li>Built the anticheat system from scratch, raising bot detection from 38% to 83%</li>
+                    <li>Contributor to the image service that renders battles, breeding, events and custom sprites</li>
+                    <li>704 merged pull requests across the bot, image service, anticheat and data pipeline</li>
+                </ul>
+                <p class="tags"><span>Python</span><span>MongoDB</span><span>Redis</span><span>Docker</span><span>Kubernetes</span></p>
+            </article>
+        </section>
+
+        <section id="projects" class="wrap">
+            <h2>Other projects</h2>
+            <div class="grid">
+                <a class="card link-card" href="https://github.com/WitherredAway/Yeet">
+                    <h3>Yeet</h3>
+                    <p>Discord bot built around a chat-native pixel art editor.</p>
+                    <p class="tags"><span>Python</span><span>discord.py</span><span>Pillow</span></p>
+                </a>
+                <a class="card link-card" href="https://github.com/WitherredAway/gists.py">
+                    <h3>gists.py</h3>
+                    <p>Asynchronous Python wrapper for the GitHub Gists API, published on PyPI.</p>
+                    <p class="tags"><span>Python</span><span>aiohttp</span></p>
+                </a>
+                <div class="card">
+                    <h3>Pokétwo tools</h3>
+                    <p>Small helpers for Pokétwo players.</p>
+                    <ul class="tool-list">
+                        <li><a href="/tools/ids/">Extract Pokémon IDs from embeds</a></li>
+                        <li><a href="/tools/pokemon-names/">Extract Pokémon names from embeds</a></li>
+                        <li><a href="/tools/prefix-replacer/">Replace the prefix in tags</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="sub">Open-source contributions</h3>
+            <ul class="contribs">
+                <li><a href="https://github.com/scarletcafe/jishaku/pull/251">jishaku</a><span>Added a <code>rerun</code> command that re-executes commands from replied messages</span></li>
+                <li><a href="https://github.com/jay3332/pilmoji/pull/27">pilmoji</a><span>Added a <code>node_spacing</code> option for spacing between text nodes</span></li>
+                <li><a href="https://github.com/PokeAPI/pokeapi/pull/1099">PokeAPI</a><span>Fixed the Teal Mask item identifier</span></li>
+                <li><a href="https://github.com/HamzaYslmn/Forza-Horizon-DualSense-Python/pull/30">Forza Horizon DualSense</a><span>Fixed Steam game paths containing spaces and parentheses</span></li>
+            </ul>
+        </section>
+
+        <section id="contact" class="wrap contact">
+            <h2>Contact</h2>
+            <p>Questions, bug reports or app feedback: email me, or open an issue on the app's GitHub repo.</p>
+            <div class="actions">
+                <a class="btn primary" href="mailto:witherredaway@gmail.com">witherredaway@gmail.com</a>
+                <a class="btn" href="https://github.com/WitherredAway">github.com/WitherredAway</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="wrap footer">
+        <p>© <span id="year">2026</span> Witherr</p>
+    </footer>
+</body>
 </html>
